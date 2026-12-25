@@ -1,3 +1,4 @@
+
 # CampusDrive
 
 A multi-tenant SaaS file vault designed for college
@@ -273,7 +274,7 @@ Example JSON error:
 ### Clone repository
 
 ```powershell
-git clone https://github.com/iamanshumanyadav/cloud_computing_project1
+git clone https://github.com/iamanshumanyadav/cloud_computing_project1.git
 
 cd campusdrive510
 ```
@@ -466,3 +467,5 @@ B.Tech Computer Science and Engineering
 
 GitHub:
 https://github.com/iamanshumanyadav
+
+# cloud_computing_project1
